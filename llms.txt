@@ -19,4 +19,10 @@ This file provides a content guide, not crawling restrictions or a grant of copy
 ## Optional
 
 - [Sitemap](https://didahdx.github.io/calculatorView/sitemap.xml): Public indexable pages.
+- [Consultant tax calculator](https://didahdx.github.io/calculatorView/consultant-tax-calculator.html): Resident-individual 2026 withholding, annual income tax and selected personal payments.
+- [Historical PAYE calculator](https://didahdx.github.io/calculatorView/historical-paye-calculator.html): October 2009–September 2024 PAYE-only estimates.
+- [Salary raise analyser](https://didahdx.github.io/calculatorView/salary-raise-calculator.html): Compare gross pay and estimated take-home pay.
+- [Contribution projection](https://didahdx.github.io/calculatorView/contribution-projection.html): Constant-payment arithmetic over a chosen number of years.
+- [Loan repayment planner](https://didahdx.github.io/calculatorView/loan-planner.html): Repayments, editable living costs and a cash cushion.
+- [Methodology and limitations](https://didahdx.github.io/calculatorView/methodology.html): Rule selection, cash and tax distinctions, verification and privacy assumptions.
 - [KRA PAYE guidance](https://www.kra.go.ke/individual/filing-paying/types-of-taxes/paye): Official PAYE information; check effective dates before applying a rule.
