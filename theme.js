@@ -23,7 +23,7 @@
     root.dataset.theme = resolved;
     root.dataset.themePreference = preference;
     const meta = document.querySelector('meta[name="theme-color"]');
-    if (meta) meta.content = resolved === "dark" ? "#101713" : "#f5f4ef";
+    if (meta) meta.content = resolved === "dark" ? "#101511" : "#ffffff";
     document
       .querySelectorAll("select[data-theme-control]")
       .forEach((select) => {
